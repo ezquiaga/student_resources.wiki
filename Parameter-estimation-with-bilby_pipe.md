@@ -3,11 +3,13 @@ bilby_pipe is a high-level interface to the bilby gravitational-wave inference l
 
 We will assume here that you already have a working installation of bilby_pipe. I recommend using the IGWN conda environment that you can find [here](https://computing.docs.ligo.org/conda/environments/).
 
+Relevant files for this tutorial can be found in the github repository folder [gw_parameter_estimation/bilby_pipe](https://github.com/ezquiaga/student_resources/tree/main/gw_parameter_estimation/bilby_pipe)
+
 ## Step 1: Create a configuration file
-We provide an example in the [github repository](https://github.com/ezquiaga/student_resources/blob/main/gw_parameter_estimation/bilby_pipe/example_bbh_bilby_pipe.ini).
+We provide an example in the github repository: [example_bbh_bilby_pipe.ini](https://github.com/ezquiaga/student_resources/blob/main/gw_parameter_estimation/bilby_pipe/example_bbh_bilby_pipe.ini).
 
 ## Step 2: Define the prior file
-We provide an example in the [github repository](https://github.com/ezquiaga/student_resources/blob/main/gw_parameter_estimation/bilby_pipe/example_bbh.prior)
+We provide an example in the github repository: [example_bbh.prior](https://github.com/ezquiaga/student_resources/blob/main/gw_parameter_estimation/bilby_pipe/example_bbh.prior)
 
 ## Step 3: Run the analysis
 In order to run the analysis you need first to activate the environment where bilby_pipe is installed, for example:
